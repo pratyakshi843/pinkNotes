@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Pihu's Love Notes 💖</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="hearts-bg"></div>
+
+  <h1>  Add Your Notes 💖</h1>
+
+  <div class="note-input">
+    <textarea id="noteInput" placeholder="Type your sweet note..."></textarea>
+
+    <div class="controls">
+      <select id="noteColor">
+        <option value="#ffc0cb">Pink</option>
+        <option value="#ffb6c1">Light Pink</option>
+        <option value="#ffe4e1">Peach</option>
+        <option value="#ff69b4">Hot Pink</option>
+        <option value="#fddde6">Blush</option>
+      </select>
+      <button onclick="addNote()">➕ Add Note</button>
+    </div>
+  </div>
+
+  <div class="notes-container" id="notesContainer"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
